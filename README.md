@@ -31,4 +31,4 @@ _Coming soon: API Gateway (.NET) and an invoice-OCR + LLM extraction demo._
 - 🤖 Exploring agentic AI workflows for business-process automation
 
 ## Get in touch
-[LinkedIn](https://linkedin.com/in/harendra-pratap) · harendrapratap194@gmail.com
+[LinkedIn](https://linkedin.com/in/harendra-pratap) · jnvk.harendrasingh1951999@gmail.com
