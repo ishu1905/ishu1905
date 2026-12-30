@@ -1,7 +1,7 @@
 # Hi, I'm Harendra Pratap Singh 👋
 
 **Software Developer · .NET · Angular · SQL Server · LLM Integration**
-📍 Indore, India
+📍 Indore, India · 🌐 [portfolio-harendra.vercel.app](https://portfolio-harendra.vercel.app)
 
 I build and support enterprise SaaS applications, with 3+ years of experience
 across backend APIs, SQL Server performance work and production support.
@@ -31,4 +31,4 @@ _Coming soon: API Gateway (.NET) and an invoice-OCR + LLM extraction demo._
 - 🤖 Exploring agentic AI workflows for business-process automation
 
 ## Get in touch
-[LinkedIn](https://linkedin.com/in/harendra-pratap) · jnvk.harendrasingh1951999@gmail.com
+[Portfolio](https://portfolio-harendra.vercel.app) · [LinkedIn](https://linkedin.com/in/harendra-pratap) · jnvk.harendrasingh1951999@gmail.com
